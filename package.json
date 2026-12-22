@@ -37,14 +37,15 @@
         "prettier": "^3.5.3",
         "typescript": "~5.8.3",
         "typescript-eslint": "^8.72.1",
-        "vite": "^6.4.5",
+        "vite": "^6.4.6",
         "vite-plugin-dts": "^4.5.4"
     },
     "pnpm": {
         "overrides": {
             "minimatch@^9": "^11.0.8",
             "minimatch@^10": "^11.0.8",
-            "cross-spawn@^7": "^7.1.2"
+            "cross-spawn@^7": "^7.1.2",
+            "semver@~7.7.4": "^7.8.6"
         }
     }
 }
