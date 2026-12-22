@@ -8,6 +8,7 @@ overrides:
   minimatch@^9: ^11.0.8
   minimatch@^10: ^11.0.8
   cross-spawn@^7: ^7.1.2
+  semver@~7.7.4: ^7.8.6
 
 importers:
 
@@ -32,11 +33,11 @@ importers:
         specifier: ^8.72.1
         version: 8.72.1(eslint@9.39.5)(typescript@5.8.3)
       vite:
-        specifier: ^6.4.5
-        version: 6.4.5
+        specifier: ^6.4.6
+        version: 6.4.6
       vite-plugin-dts:
         specifier: ^4.5.4
-        version: 4.5.4(rollup@4.68.0)(typescript@5.8.3)(vite@6.4.5)
+        version: 4.5.4(rollup@4.68.0)(typescript@5.8.3)(vite@6.4.6)
 
 packages:
 
@@ -1034,11 +1035,6 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -1133,8 +1129,8 @@ packages:
       vite:
         optional: true
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -1381,7 +1377,7 @@ snapshots:
       diff: 8.0.4
       minimatch: 11.0.10
       resolve: 1.22.14
-      semver: 7.7.4
+      semver: 7.8.6
       source-map: 0.6.1
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -1491,7 +1487,7 @@ snapshots:
       import-lazy: 4.0.0
       jju: 1.4.0
       resolve: 1.22.14
-      semver: 7.7.4
+      semver: 7.8.6
 
   '@rushstack/problem-matcher@0.2.1': {}
 
@@ -2130,8 +2126,6 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.68.0
       fsevents: 2.3.3
 
-  semver@7.7.4: {}
-
   semver@7.8.6: {}
 
   shebang-command@2.0.0:
@@ -2196,7 +2190,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite-plugin-dts@4.5.4(rollup@4.68.0)(typescript@5.8.3)(vite@6.4.5):
+  vite-plugin-dts@4.5.4(rollup@4.68.0)(typescript@5.8.3)(vite@6.4.6):
     dependencies:
       '@microsoft/api-extractor': 7.60.1
       '@rollup/pluginutils': 5.5.1(rollup@4.68.0)
@@ -2209,13 +2203,13 @@ snapshots:
       magic-string: 0.30.21
       typescript: 5.8.3
     optionalDependencies:
-      vite: 6.4.5
+      vite: 6.4.6
     transitivePeerDependencies:
       - '@types/node'
       - rollup
       - supports-color
 
-  vite@6.4.5:
+  vite@6.4.6:
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
